@@ -1,0 +1,5 @@
+pandas >= 2.2.0
+numpy >= 2.3.5
+matplotlib >= 3.10.7
+colorlog >= 6.10.1
+pyfiglet >= 1.0.4
